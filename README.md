@@ -36,3 +36,7 @@ This guide is about building entry-point prevention, not live reptile removal. K
 [English reptile entry inspection](https://maribsanitation.wordpress.com/en/reptile-entry-point-inspection/)
 
 [المكتبة الأم للمكافحة](https://github.com/marabelmadennhsanitation/pest-control-services) · هذه إرشادات توعوية، ليست تشخيصاً أو ضماناً للتغطية الفورية؛ تُراجع منطقة العقار وملاءمة العمل والموافقات قبل التنفيذ. لا تُنشر بيانات العملاء في Issues.
+
+## منشور توعوي مرتبط / Related educational social post
+
+- [Pinterest — الوقاية من دخول الزواحف في دبي / Reptile entry prevention in Dubai](https://www.pinterest.com/pin/1121537113495217911/) — منشور توعوي عن الوقاية من دخول الزواحف في دبي، دون ادعاء توثيق ميداني أو ضمان الوقاية. / Dubai-specific educational reference, not field-work evidence.
